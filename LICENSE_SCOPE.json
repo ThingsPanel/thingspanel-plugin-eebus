@@ -1,0 +1,106 @@
+{
+  "first_party_license": "Apache-2.0",
+  "official_license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+  "first_party_files": [
+    {
+      "path": ".dockerignore",
+      "sha256": "760af911f6e0587267a7b018000ab7011d797fa25cac86e8c814e031d41dc8e2"
+    },
+    {
+      "path": "Dockerfile",
+      "sha256": "bde576e38c107b309a37849af4418a6a60186e202b1dc604eb1a5713a8de137a"
+    },
+    {
+      "path": "cmd/eebus-identity/main.go",
+      "sha256": "d9d2e71f9b9f7501156d07d01d1ab5b5a065097b9b7b1ba16a814e57b6bfa9cc"
+    },
+    {
+      "path": "cmd/eebus-identity/main_test.go",
+      "sha256": "07b7079c233bbaaca886259669556ce1e333739d9e20edb1e016c68781bc2acb"
+    },
+    {
+      "path": "cmd/labsim/identity.go",
+      "sha256": "9e9b8485f6698f0a059b5c1c070adbe5c361172c1b0d1fb41ae122fc8353df35"
+    },
+    {
+      "path": "cmd/labsim/main.go",
+      "sha256": "dffc61d19d467b0e98c207a66494f3f17084c960695044642d312737f5641b6d"
+    },
+    {
+      "path": "device-connector.yaml",
+      "sha256": "a78d390fb1fc99c633ff1fd360fd4be4ce017f6802bf51a58cba1b6bf4f3465d"
+    },
+    {
+      "path": "driver.go",
+      "sha256": "2b1752dadb7062fc26e0906a495b35361002cb214a0931fb276200a18c67c4e1"
+    },
+    {
+      "path": "driver_test.go",
+      "sha256": "13db086110f2e138d31c88eca7eced3f0065d66a699560b7684011e3f15e4de3"
+    },
+    {
+      "path": "forms.go",
+      "sha256": "63f38ed0f0707df30e27ba75f4386d54a28b6484763b0c8c22f11ec68cb38e21"
+    },
+    {
+      "path": "go.mod",
+      "sha256": "44afdf7fac0be2d650c4f99a7f39e96724f6b026b1b713e9f8230770eb4a5eac"
+    },
+    {
+      "path": "go.sum",
+      "sha256": "dfc345518d6c774e27e0797dfa688289d9eb0948903c6c2b94dd42a5ede11fd8"
+    },
+    {
+      "path": "internal/labship/discovery.go",
+      "sha256": "3c6798bc402563f7e3f5f9ae3773f7869ae68ed73b1ee86428e2648aad822257"
+    },
+    {
+      "path": "live_network_test.go",
+      "sha256": "55f21e4ddbfd51f9f5dfd9c5e5c7043e586fe054114c3303eb29c6e6b5c1b7aa"
+    },
+    {
+      "path": "main.go",
+      "sha256": "4b87ab23be41924fdbbe198c10e32b1bdf6bd62e0c7285a4cd430e5beccf2b34"
+    },
+    {
+      "path": "native.go",
+      "sha256": "b735c27bab70afbab92387b8e428e24011e1852611a1b90085c8e793056aa975"
+    },
+    {
+      "path": "pem_test.go",
+      "sha256": "2a69bda9ec311e3fb2b590eccabbed3ea6ad3af86f401d7a0eb388fee199c06b"
+    },
+    {
+      "path": "plugin-catalog-entry.example.json",
+      "sha256": "485692fc28456d08398a7df757f9e085e7133aa74ff554cc23f68abc93977f56"
+    },
+    {
+      "path": "reconcile.go",
+      "sha256": "6f81cb5fd89ace8c2fdccfd37ffd5c591853981fa26053f7ae0cc1db796a5843"
+    },
+    {
+      "path": "runtime.go",
+      "sha256": "c2eb496af2b96965e2d79c38d47daf9a200c7101bafb6af1d7bda419b1d969df"
+    },
+    {
+      "path": "runtime_test.go",
+      "sha256": "09c8953ce072dc660ac764c81049cb3566e285b671fb649ec49aec0289d1660f"
+    },
+    {
+      "path": "transport_fleetlab.go",
+      "sha256": "3551010e01284b645e1d094bacd6ee46baacdd18bdb0774bdb77186f903de698"
+    },
+    {
+      "path": "transport_native.go",
+      "sha256": "8293632f7d0ef907772fb6372f5efd4402063cec3a280c04837256953867a711"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "689cc5bca214bb2507802dc846eb098308d346ebfe5b694ac3c9493396aebe0f"
+    }
+  ],
+  "third_party_terms": "Preserved in original license/NOTICE files; schemas/models/generated bindings keep their original license",
+  "sdk": "Maintainer confirmed ThingsPanel ownership and Apache-2.0 decision; pinned v1.1.0 archive metadata is not rewritten",
+  "source_baseline": "432df3714ec7e8718b458be5a1629ce65c58633a",
+  "source_path": "connectors/eebus"
+}
