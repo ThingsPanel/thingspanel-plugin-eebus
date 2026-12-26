@@ -12,7 +12,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/ThingsPanel/thingspanel-connector-kit/connectors/eebus/internal/labship"
+	"github.com/ThingsPanel/thingspanel-plugin-eebus/internal/labship"
 	eapi "github.com/enbility/eebus-go/api"
 	"github.com/enbility/eebus-go/service"
 	shipapi "github.com/enbility/ship-go/api"

@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/ThingsPanel/thingspanel-connector-kit/connectors/eebus/internal/labship"
+	"github.com/ThingsPanel/thingspanel-plugin-eebus/internal/labship"
 	shipapi "github.com/enbility/ship-go/api"
 	"github.com/enbility/ship-go/hub"
 )

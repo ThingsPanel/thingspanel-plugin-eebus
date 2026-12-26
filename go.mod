@@ -1,4 +1,4 @@
-module github.com/ThingsPanel/thingspanel-connector-kit/connectors/eebus
+module github.com/ThingsPanel/thingspanel-plugin-eebus
 
 go 1.22.0
 
